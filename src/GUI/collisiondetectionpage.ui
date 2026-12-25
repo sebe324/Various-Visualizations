@@ -28,6 +28,10 @@ QPushButton:hover{
 background-color:#576574;
 }
 
+QPushButton:pressed{
+background-color:#101922;
+}
+
 QComboBox{
 padding:5px;
 font-size:25px;
