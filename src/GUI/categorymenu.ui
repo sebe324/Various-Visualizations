@@ -24,6 +24,10 @@ color:white;
 
 QPushButton:hover{
 	background-color:#576574;
+}
+
+QPushButton:pressed{
+	background-color:#101922;
 }</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
